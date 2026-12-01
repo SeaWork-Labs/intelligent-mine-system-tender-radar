@@ -1,0 +1,19 @@
+display_name: "智能矿山系统招投标商机雷达"
+display_name_en: "Intelligent Mine System Tender Radar"
+short_description: "发现智能矿山系统商机，核验建设范围与子系统清单、软硬件与接口边界、网络制式及验收指标"
+description: "查询以智能矿山系统（综合管控平台与系统集成、采掘生产子系统智能化、安全监测与灾害预警、通信网络与基础设施及运维升级）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额筛选，输出清单；默认全国近30天第1页，分析默认近6个月采样。区分四类业务形态；仅写「智能矿山」「智慧矿山」「矿山智能化」而未披露是系统建设与集成，还是单品设备货物、煤炭及矿产品贸易、地质勘查、井巷土建、通用GIS与测绘、标准化评审咨询或同词异义品类的，标「系统标的待核验」；未披露建设范围与子系统清单、矿井类型与井上井下范围、软硬件与接口边界、通信与网络制式、数据接入与安全要求、工期与服务期、SLA与验收指标的标「系统范围待核验」。范围、子系统、软硬边界与工期以公告原文为准，不预设厂商与技术路线，不代为投标。排除单品设备与耗材货物采购、煤炭及矿产品贸易、地质勘查与资源评估、矿山土建与井巷工程、采矿设备与车辆整车采购、爆破器材、安全生产标准化评审咨询、通用GIS与测绘服务、通用办公IT与桌面运维、公众移动通信套餐、独立视频监控设备运维、门禁一卡通、环保监测与排污治理工程。"
+default_prompt: "使用 $intelligent-mine-system-tender-radar 查找智能矿山系统商机，并依据公告核验建设范围与子系统清单、矿井类型与井上井下范围、软硬件与接口边界、通信与网络制式、数据接入与安全要求、工期与验收指标。"
+examples_zh:
+  - "查全国近30天智能矿山系统项目的招标公告，先看第1页。"
+  - "核验这份智能矿山系统公告是否写明建设范围与子系统清单、矿井类型与井上井下范围、软硬件与接口边界、通信与网络制式、数据接入与安全要求、工期与验收指标。"
+  - "分析近6个月智能矿山系统公告的地区分布，区分综合管控平台与系统集成、采掘生产子系统智能化、安全监测与灾害预警、通信网络与基础设施及运维升级，说明样本范围与限制。"
+examples_en:
+  - "Find intelligent mine system tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this intelligent mine system tender states the subsystem scope, mine type, surface and underground coverage, software and hardware boundaries, interfaces, network modes, data access, security, schedule and acceptance criteria."
+  - "Analyze the regional distribution of intelligent mine system notices over the last six months, separating control platforms and integration, production subsystems, safety monitoring and warning, and networks with operations upgrades, and state the sample limits."
+interface:
+  display_name: "智能矿山系统招投标商机雷达"
+  short_description: "发现智能矿山系统商机，核验建设范围与子系统清单、软硬件与接口边界、网络制式及验收指标"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $intelligent-mine-system-tender-radar 查找并核验智能矿山系统商机。"
